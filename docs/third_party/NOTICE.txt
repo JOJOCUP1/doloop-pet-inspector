@@ -1,0 +1,8 @@
+Bundled third-party components; original project code is MIT.
+opencv-python==5.0.0.93: Apache 2.0
+numpy==2.5.4: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+Pillow==12.3.0: MIT-CMU
+pyinstaller==6.22.3: GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)
+pyinstaller-hooks-contrib==2026.8: None
+Python 3.14.0 runtime: PSF license. PyInstaller bootloader has its distribution exception.
+See the copied upstream license files, including OpenCV bundled FFmpeg notices.

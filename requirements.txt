@@ -1,0 +1,4 @@
+# Versions validated on Windows x64 / Python 3.14.
+opencv-python==5.0.0.93
+numpy==2.5.4
+Pillow==12.3.0
